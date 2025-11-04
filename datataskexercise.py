@@ -6,7 +6,7 @@ student_roster_df = pd.read_csv('Data_Preparation_Exercise_2022 (6).xlsx - Stude
 teacher_df = pd.read_csv('Data_Preparation_Exercise_2022 (6).xlsx - Teacher.csv')
 
 # all number/ID additions have same logic
-def add_demographics_column(df, column):
+def add_column_on_id_number(df, column):
     # Merge main_df with student_roster_df to bring in the column
     df = pd.merge(df, student_roster_df[['Student ID', column]],
                   left_on='Student Number', right_on='Student ID', how='left')
@@ -19,10 +19,10 @@ def add_demographics_column(df, column):
 main_df = ap_results_df.copy()
 
 # Merge main_df with student_roster_df to bring in the 'School' column without renaming
-main_df = add_demographics_column(main_df, 'School')
+main_df = add_column_on_id_number(main_df, 'School')
 
 # Merge main_df with student_roster_df to get the 'Grade' for each student
-main_df = add_demographics_column(main_df, 'Grade')
+main_df = add_column_on_id_number(main_df, 'Grade')
 
 # mapping to replace grade cells
 cohort_year = {'12th Grade': 2022, '11th Grade': 2023, '10th Grade': 2024, '9th Grade': 2025}
@@ -38,7 +38,7 @@ pass_fail = lambda x: 'Pass' if x in [3, 4, 5] else 'Fail'
 main_df['Pass/Fail'] = main_df['Score'].apply(pass_fail)
 
 for column in ['Lunch Status', 'Ethnicity', 'Gender']:
-  main_df = add_demographics_column(main_df, column)
+  main_df = add_column_on_id_number(main_df, column)
 
 # Swap School and Subject column names
 teacher_df = teacher_df.rename(columns={'School': 'Subject', 'Subject': 'School'})
