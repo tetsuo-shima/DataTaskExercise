@@ -40,7 +40,7 @@ main_df['Pass/Fail'] = main_df['Score'].apply(pass_fail)
 for column in ['Lunch Status', 'Ethnicity', 'Gender']:
   main_df = add_column_on_id_number(main_df, column)
 
-# Swap School and Subject column names
+# Swap School and Subject column names in Teacher dataframe
 teacher_df = teacher_df.rename(columns={'School': 'Subject', 'Subject': 'School'})
 
 # Add Teacher by joining on 'Subject' and 'School'
