@@ -1,0 +1,721 @@
+Student Number,Score,Subject
+303000105,4,Biology
+301001086,4,Biology
+306001140,2,Biology
+303000119,2,Biology
+303000023,4,Biology
+301001329,3,Biology
+301001089,1,Biology
+301001093,2,Biology
+303000132,3,Biology
+142021427,3,Biology
+301001053,2,Biology
+401000071,2,Biology
+301001371,2,Biology
+301001066,2,Biology
+301001067,4,Biology
+301001068,4,Biology
+401000072,2,Biology
+303000151,3,Biology
+301001309,3,Biology
+303000108,2,Biology
+301001140,2,Biology
+301001155,1,Biology
+301200011,2,Biology
+205004575,3,Biology
+214848822,3,Biology
+203694971,5,Biology
+203694989,4,Biology
+208208967,3,Biology
+274765734,2,Biology
+204772024,3,Biology
+207903279,2,Biology
+205808363,3,Biology
+206165508,2,Biology
+203061916,4,Biology
+205041064,3,Biology
+204287536,2,Biology
+206737116,3,Biology
+219344512,2,Biology
+225942358,2,Biology
+203372628,2,Biology
+219263258,2,Biology
+204964423,2,Biology
+206404378,4,Biology
+203923982,2,Biology
+204811632,2,Biology
+219498292,2,Biology
+203871470,3,Biology
+204148613,2,Biology
+209778539,3,Biology
+219498318,3,Biology
+205214851,2,Biology
+274858554,2,Biology
+204737043,2,Biology
+204453609,3,Biology
+205192396,3,Biology
+204303044,2,Biology
+207323221,3,Biology
+203252622,2,Biology
+206025421,3,Biology
+201827722,3,Biology
+205192131,2,Biology
+401000104,1,Calc AB
+303000110,1,Calc AB
+301001044,1,Calc AB
+301001130,2,Calc AB
+303000119,1,Calc AB
+301001329,3,Calc AB
+301001006,4,Calc AB
+302001072,3,Calc AB
+301200010,1,Calc AB
+301001091,1,Calc AB
+301001092,1,Calc AB
+401000101,3,Calc AB
+301001093,1,Calc AB
+303000131,1,Calc AB
+142021427,1,Calc AB
+301001053,2,Calc AB
+301001371,4,Calc AB
+301001162,2,Calc AB
+303000157,1,Calc AB
+303000108,4,Calc AB
+303000163,1,Calc AB
+270307333,4,Calc AB
+274999861,5,Calc AB
+275078996,5,Calc AB
+203394838,5,Calc AB
+200318384,4,Calc AB
+203305891,4,Calc AB
+200052033,5,Calc AB
+204909022,5,Calc AB
+209471101,3,Calc AB
+217156264,4,Calc AB
+202996872,3,Calc AB
+205727332,1,Calc AB
+303000105,5,Calc BC
+301001086,5,Calc BC
+303000116,2,Calc BC
+303000117,1,Calc BC
+303000023,5,Calc BC
+303000132,3,Calc BC
+303000133,3,Calc BC
+401000071,3,Calc BC
+301001058,2,Calc BC
+301001368,4,Calc BC
+301001142,3,Calc BC
+301001066,1,Calc BC
+301001067,5,Calc BC
+301001068,5,Calc BC
+303000145,3,Calc BC
+301001108,4,Calc BC
+401000072,1,Calc BC
+301001076,1,Calc BC
+303000151,2,Calc BC
+301001309,3,Calc BC
+303000156,3,Calc BC
+303000165,3,Calc BC
+301200011,3,Calc BC
+306001101,3,Calc BC
+401000007,3,Chemistry
+700000005,3,Chemistry
+401000012,2,Chemistry
+401000102,1,Chemistry
+301001369,2,Chemistry
+401000031,2,Chemistry
+306001287,1,Chemistry
+401000034,3,Chemistry
+401000039,2,Chemistry
+301001154,3,Chemistry
+401000041,3,Chemistry
+401000042,2,Chemistry
+401000045,2,Chemistry
+700000041,3,Chemistry
+401000049,3,Chemistry
+301001138,2,Chemistry
+301001350,1,Chemistry
+401000050,2,Chemistry
+700000058,2,Chemistry
+303000105,4,Computer Science A
+301001086,4,Computer Science A
+303000023,5,Computer Science A
+401000101,3,Computer Science A
+303000132,3,Computer Science A
+401000071,4,Computer Science A
+301001058,4,Computer Science A
+301001368,4,Computer Science A
+301001142,3,Computer Science A
+301001067,4,Computer Science A
+301001068,5,Computer Science A
+303000145,4,Computer Science A
+303000151,4,Computer Science A
+306001101,4,Computer Science A
+303000023,5,English Lang and Composition
+204010599,2,English Lang and Composition
+270485832,3,English Lang and Composition
+270081946,2,English Lang and Composition
+275078996,4,English Lang and Composition
+275078293,2,English Lang and Composition
+270039415,2,English Lang and Composition
+215509670,2,English Lang and Composition
+203089842,4,English Lang and Composition
+274080092,2,English Lang and Composition
+201823614,2,English Lang and Composition
+200051324,4,English Lang and Composition
+206026312,2,English Lang and Composition
+203371976,4,English Lang and Composition
+303000105,4,English Lit and Composition
+301001086,5,English Lit and Composition
+303000116,3,English Lit and Composition
+301001329,4,English Lit and Composition
+302001072,3,English Lit and Composition
+303000131,2,English Lit and Composition
+303000132,3,English Lit and Composition
+301001053,3,English Lit and Composition
+401000071,3,English Lit and Composition
+301001058,3,English Lit and Composition
+301001368,2,English Lit and Composition
+301001142,2,English Lit and Composition
+301001066,3,English Lit and Composition
+301001067,4,English Lit and Composition
+301001068,5,English Lit and Composition
+303000145,3,English Lit and Composition
+401000072,3,English Lit and Composition
+303000151,3,English Lit and Composition
+301001309,5,English Lit and Composition
+303000108,2,English Lit and Composition
+301200011,3,English Lit and Composition
+306001101,3,English Lit and Composition
+700000001,5,English Lit and Composition
+401000005,4,English Lit and Composition
+401000007,4,English Lit and Composition
+306001104,5,English Lit and Composition
+401000012,3,English Lit and Composition
+401000016,5,English Lit and Composition
+401000102,2,English Lit and Composition
+401000024,3,English Lit and Composition
+301001369,2,English Lit and Composition
+401000031,3,English Lit and Composition
+401000033,2,English Lit and Composition
+401000034,2,English Lit and Composition
+401000039,3,English Lit and Composition
+301001154,3,English Lit and Composition
+401000041,3,English Lit and Composition
+401000043,3,English Lit and Composition
+700000041,3,English Lit and Composition
+700000043,3,English Lit and Composition
+401000049,3,English Lit and Composition
+401000060,3,English Lit and Composition
+401000063,4,English Lit and Composition
+700000005,4,English Lit and Composition
+270307333,2,Environmental Science
+204010599,2,Environmental Science
+204845895,2,Environmental Science
+202660890,1,Environmental Science
+274443480,1,Environmental Science
+202934311,1,Environmental Science
+275131837,1,Environmental Science
+203305891,3,Environmental Science
+200052033,2,Environmental Science
+201823614,1,Environmental Science
+204909022,4,Environmental Science
+203371976,2,Environmental Science
+274863513,2,Environmental Science
+216224865,2,Environmental Science
+205727332,1,Environmental Science
+207774696,2,Environmental Science
+204118467,1,US Gov and Politics
+200273258,3,US Gov and Politics
+270485832,3,US Gov and Politics
+270081946,3,US Gov and Politics
+275078996,4,US Gov and Politics
+216224824,3,US Gov and Politics
+275078293,2,US Gov and Politics
+215509670,3,US Gov and Politics
+200318384,2,US Gov and Politics
+202918827,3,US Gov and Politics
+270307572,3,US Gov and Politics
+274080092,1,US Gov and Politics
+200051324,4,US Gov and Politics
+206165276,2,US Gov and Politics
+204909022,4,US Gov and Politics
+204936744,1,US Gov and Politics
+275279198,3,US Gov and Politics
+205810427,3,US Gov and Politics
+274863513,3,US Gov and Politics
+202996872,3,US Gov and Politics
+306001140,2,US History
+301001044,2,US History
+303000116,2,US History
+303000117,2,US History
+301001089,1,US History
+301200010,3,US History
+301001091,3,US History
+301001092,2,US History
+301001093,4,US History
+303000131,4,US History
+142021427,4,US History
+301001053,4,US History
+303000142,4,US History
+301001058,5,US History
+301001368,5,US History
+301001142,3,US History
+301001066,3,US History
+401000072,4,US History
+301001309,4,US History
+303000156,2,US History
+303000157,3,US History
+303000108,3,US History
+301001140,4,US History
+301200011,5,US History
+306001101,5,US History
+205461395,2,US History
+204006076,1,US History
+205004575,2,US History
+204407365,2,US History
+204329361,2,US History
+214848822,3,US History
+204843601,2,US History
+203694971,4,US History
+203694989,4,US History
+203571559,1,US History
+206397622,1,US History
+214892051,2,US History
+204373591,1,US History
+205909583,2,US History
+208208967,5,US History
+204964902,1,US History
+274765734,2,US History
+268864865,1,US History
+204772024,4,US History
+207903279,2,US History
+205808363,2,US History
+206165508,1,US History
+205056336,3,US History
+203061916,4,US History
+205376163,3,US History
+206441545,1,US History
+205192107,3,US History
+205041064,3,US History
+207907494,3,US History
+204287536,1,US History
+206737116,3,US History
+204111702,2,US History
+206344277,2,US History
+205174782,3,US History
+225942358,3,US History
+219263258,4,US History
+206404378,3,US History
+274307347,2,US History
+205948284,1,US History
+209444785,2,US History
+206578197,1,US History
+204657266,2,US History
+270039183,2,US History
+219343712,2,US History
+206110421,2,US History
+203923982,2,US History
+203871470,3,US History
+204148613,2,US History
+209778539,2,US History
+219498318,2,US History
+205214851,1,US History
+205593676,3,US History
+274858554,3,US History
+204258966,3,US History
+275049849,1,US History
+207323221,2,US History
+206025421,3,US History
+205929656,2,US History
+201827722,4,US History
+301001259,3,World History
+301001262,3,World History
+301001265,3,World History
+301001198,2,World History
+301001344,5,World History
+303001210,5,World History
+303001004,2,World History
+306001155,3,World History
+305001462,3,World History
+700000026,2,World History
+301001208,2,World History
+301001281,2,World History
+303001002,3,World History
+306001136,3,World History
+301001284,3,World History
+306001126,2,World History
+301001215,2,World History
+301001372,5,World History
+301001290,3,World History
+301001293,2,World History
+301001219,3,World History
+301001296,2,World History
+8268663994,2,World History
+301001226,3,World History
+301001227,3,World History
+301001300,3,World History
+301001305,1,World History
+301001307,3,World History
+301001308,3,World History
+301001240,2,World History
+301001244,1,World History
+301001311,3,World History
+305001329,3,World History
+301001432,3,World History
+301001250,3,World History
+301001251,4,World History
+301001253,3,World History
+306001122,3,World History
+301001257,3,World History
+301001324,2,World History
+301001327,2,World History
+306001132,3,World History
+209472695,3,World History
+209371715,2,World History
+206661027,2,World History
+205771157,4,World History
+206707564,3,World History
+204405351,1,World History
+206706483,3,World History
+206252132,2,World History
+205075369,2,World History
+207274473,2,World History
+204899629,1,World History
+204808745,1,World History
+207396946,2,World History
+207928268,3,World History
+206320202,3,World History
+203108428,2,World History
+205166911,1,World History
+205284250,1,World History
+208044636,2,World History
+206976425,2,World History
+206687774,2,World History
+206635062,2,World History
+205707052,4,World History
+220033542,2,World History
+208702977,3,World History
+206535304,1,World History
+205490840,4,World History
+209554005,1,World History
+208115246,4,World History
+208192104,1,World History
+206660961,3,World History
+204813539,2,World History
+206605677,1,World History
+206661092,1,World History
+208080606,3,World History
+206765570,2,World History
+204453781,1,World History
+203923867,1,World History
+206406126,3,World History
+215898867,2,World History
+206560302,3,World History
+270630593,1,World History
+207472770,2,World History
+206320681,2,World History
+204228225,4,World History
+205707094,1,World History
+219758430,3,World History
+205763048,1,World History
+206424665,4,World History
+204169650,4,World History
+206314502,2,World History
+204778518,2,World History
+206830523,2,World History
+209376276,2,World History
+221282155,3,World History
+206364572,1,World History
+203755657,2,World History
+208044743,3,World History
+206316473,2,World History
+207460700,2,World History
+206579286,2,World History
+206987935,2,World History
+206283707,4,World History
+206811192,3,World History
+206534661,2,World History
+203733670,2,World History
+206320210,3,World History
+205432461,2,World History
+205413693,2,World History
+206577041,1,World History
+204207054,3,World History
+204872006,3,World History
+220253769,2,World History
+219670783,3,World History
+220253777,3,World History
+219846581,4,World History
+205905441,3,World History
+209983188,2,World History
+220253785,2,World History
+206576910,3,World History
+206605719,3,World History
+206576837,2,World History
+206578999,2,World History
+206707168,2,World History
+205365364,2,World History
+270307333,1,Biology
+274999861,2,Biology
+200273258,1,Biology
+204845895,1,Biology
+203931415,2,Biology
+270485832,2,Biology
+270081946,2,Biology
+275078996,3,Biology
+203394838,2,Biology
+275078293,2,Biology
+270039415,1,Biology
+203089842,2,Biology
+203305891,2,Biology
+200051324,2,Biology
+206026312,2,Biology
+204909022,3,Biology
+205192396,3,Biology
+275279198,2,Biology
+205810427,2,Biology
+203023718,2,Biology
+217156264,2,Biology
+202996872,2,Biology
+205727332,2,Biology
+207774696,2,Biology
+215509670,2,Biology
+303000105,5,English Lang and Composition
+301001086,4,English Lang and Composition
+303000108,3,English Lang and Composition
+303000116,3,English Lang and Composition
+301001329,3,English Lang and Composition
+302001072,3,English Lang and Composition
+303000131,2,English Lang and Composition
+303000132,4,English Lang and Composition
+301001053,3,English Lang and Composition
+401000071,3,English Lang and Composition
+301001058,4,English Lang and Composition
+301001368,2,English Lang and Composition
+301001142,2,English Lang and Composition
+301001066,2,English Lang and Composition
+301001067,4,English Lang and Composition
+401000072,3,English Lang and Composition
+301001309,3,English Lang and Composition
+301200011,4,English Lang and Composition
+306001101,3,English Lang and Composition
+301001068,5,English Lang and Composition
+303000145,4,English Lang and Composition
+204118467,2,US History
+270307333,3,US History
+204010599,2,US History
+274999861,2,US History
+204845895,2,US History
+270485832,2,US History
+270081946,2,US History
+275078996,4,US History
+204528475,2,US History
+202660890,1,US History
+274443480,1,US History
+273740647,2,US History
+203394838,2,US History
+202934311,1,US History
+216224824,3,US History
+275078293,1,US History
+270039415,2,US History
+268258852,3,US History
+200318384,3,US History
+275131837,2,US History
+203089842,3,US History
+203305891,3,US History
+202918827,3,US History
+270307572,4,US History
+274080092,2,US History
+201823614,1,US History
+208225839,2,US History
+200051324,5,US History
+206026312,2,US History
+204909022,3,US History
+203371976,2,US History
+205192396,2,US History
+275279198,4,US History
+205810427,3,US History
+274561943,2,US History
+209471101,2,US History
+203023718,4,US History
+217156264,1,US History
+274863513,3,US History
+202996872,2,US History
+205727332,3,US History
+207774696,2,US History
+215509670,3,US History
+206165276,2,US History
+271100018,1,US History
+305001360,3,World History
+700000001,4,World History
+205174782,3,World History
+401000016,4,World History
+206404378,3,World History
+401000024,2,World History
+700000023,2,World History
+401000031,2,World History
+401000033,3,World History
+305001370,2,World History
+401000039,3,World History
+301001154,3,World History
+401000043,3,World History
+219498318,1,World History
+205593676,1,World History
+274858554,1,World History
+700000043,3,World History
+401000048,2,World History
+401000049,4,World History
+204258966,3,World History
+302001007,3,World History
+302001008,3,World History
+201827722,3,World History
+401000063,4,World History
+205461395,2,World History
+204006076,1,World History
+205004575,4,World History
+204611578,2,World History
+204407365,1,World History
+204329361,3,World History
+214848822,3,World History
+204843601,3,World History
+204899629,2,World History
+203694971,4,World History
+203694989,4,World History
+203571559,2,World History
+214892051,3,World History
+204373591,1,World History
+205909583,3,World History
+208208967,3,World History
+204964902,2,World History
+274765734,2,World History
+268864865,2,World History
+204772024,4,World History
+207903279,3,World History
+205808363,3,World History
+206165508,1,World History
+205056336,3,World History
+203061916,3,World History
+205376163,3,World History
+206441545,2,World History
+205192107,3,World History
+205041064,2,World History
+207907494,3,World History
+204287536,2,World History
+205904881,3,World History
+204111702,2,World History
+206737116,4,World History
+206344277,2,World History
+206316473,1,World History
+303000116,1,World History
+301001089,1,World History
+301001092,1,World History
+303000131,1,World History
+142021427,1,World History
+303000142,1,World History
+301001371,1,World History
+301001155,1,World History
+306001140,2,World History
+303000119,2,World History
+301200010,2,World History
+301001091,2,World History
+302001001,2,World History
+301001053,2,World History
+301001058,2,World History
+301001368,2,World History
+301001142,2,World History
+301001066,2,World History
+303000145,2,World History
+301001108,2,World History
+303000151,2,World History
+303000108,2,World History
+301001140,2,World History
+301200011,2,World History
+303000105,3,World History
+301001329,3,World History
+301001093,3,World History
+303000132,3,World History
+401000071,3,World History
+301001067,3,World History
+301001068,3,World History
+301001076,3,World History
+306001101,3,World History
+301001086,4,World History
+301001309,4,World History
+209778539,3,Biology
+219498318,3,Biology
+205214851,2,Biology
+274858554,2,Biology
+204737043,2,Biology
+204453609,3,Biology
+205192396,3,Biology
+204303044,2,Biology
+207323221,3,Biology
+203252622,2,Biology
+303000119,2,World History
+301200010,2,World History
+301001091,2,World History
+302001001,2,World History
+301001053,2,World History
+301001058,2,World History
+301001368,2,World History
+301001142,2,World History
+301001066,2,World History
+303000145,2,World History
+301001108,2,World History
+303000151,2,World History
+303000108,2,World History
+301001140,2,World History
+202996872,2,US History
+205727332,3,US History
+207774696,2,US History
+215509670,3,US History
+206165276,2,US History
+271100018,1,US History
+305001360,3,World History
+700000001,4,World History
+205174782,3,World History
+401000016,4,World History
+206404378,3,World History
+401000024,2,World History
+700000023,2,World History
+401000031,2,World History
+401000043,3,English Lit and Composition
+700000041,3,English Lit and Composition
+700000043,3,English Lit and Composition
+401000049,3,English Lit and Composition
+401000060,3,English Lit and Composition
+401000063,4,English Lit and Composition
+700000005,4,English Lit and Composition
+270307333,2,Environmental Science
+204010599,2,Environmental Science
+204845895,2,Environmental Science
+202660890,1,Environmental Science
+274443480,1,Environmental Science
+202934311,1,Environmental Science
+275131837,1,Environmental Science
+203305891,3,Environmental Science
+200052033,2,Environmental Science
+201823614,1,Environmental Science
+204909022,4,Environmental Science
+205174782,3,US History
+225942358,3,US History
+219263258,4,US History
+206404378,3,US History
+274307347,2,US History
+205948284,1,US History
+209444785,2,US History
+206578197,1,US History
+204657266,2,US History
+270039183,2,US History
+219343712,2,US History
+206110421,2,US History
+203923982,2,US History
+203871470,3,US History
+204148613,2,US History
+209778539,2,US History
+219498318,2,US History
+205214851,1,US History
+205593676,3,US History
+274858554,3,US History
+204258966,3,US History
+275049849,1,US History
