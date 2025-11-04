@@ -1,0 +1,721 @@
+,Student Number,Score,Subject,School,Cohort Year,Pass/Fail,Lunch Status,Ethnicity,Gender,Teacher
+0,303000105,4,Biology,UDC-HS,2022,Pass,P,Black,F,Smith
+1,301001086,4,Biology,UDC-HS,2022,Pass,FDC,Black,F,Smith
+2,306001140,2,Biology,UDC-HS,2022,Fail,F,Black,F,Smith
+3,303000119,2,Biology,UDC-HS,2022,Fail,R,Black,F,Smith
+4,303000023,4,Biology,UDC-HS,2022,Pass,F,Hispanic,F,Smith
+5,301001329,3,Biology,UDC-HS,2022,Pass,P,Black,F,Smith
+6,301001089,1,Biology,UDC-HS,2022,Fail,F,Black,F,Smith
+7,301001093,2,Biology,UDC-HS,2022,Fail,F,Black,F,Smith
+8,303000132,3,Biology,UDC-HS,2022,Pass,F,Hispanic,M,Smith
+9,142021427,3,Biology,UDC-HS,2022,Pass,P,Black,F,Smith
+10,301001053,2,Biology,UDC-HS,2022,Fail,F,Black,F,Smith
+11,401000071,2,Biology,UDC-HS,2022,Fail,P,Asian,M,Smith
+12,301001371,2,Biology,UDC-HS,2022,Fail,R,Black,F,Smith
+13,301001066,2,Biology,UDC-HS,2022,Fail,P,Black,F,Smith
+14,301001067,4,Biology,UDC-HS,2022,Pass,F,Black,M,Smith
+15,301001068,4,Biology,UDC-HS,2022,Pass,F,Black,M,Smith
+16,401000072,2,Biology,UDC-HS,2022,Fail,FDC,Hispanic,F,Smith
+17,303000151,3,Biology,UDC-HS,2022,Pass,FDC,Hispanic,F,Smith
+18,301001309,3,Biology,UDC-HS,2022,Pass,FDC,Black,F,Smith
+19,303000108,2,Biology,UDC-HS,2022,Fail,FDC,Black,F,Smith
+20,301001140,2,Biology,UDC-HS,2022,Fail,FDC,Black,F,Smith
+21,301001155,1,Biology,UDC-HS,2022,Fail,P,Black,M,Smith
+22,301200011,2,Biology,UDC-HS,2022,Fail,FDC,Black,F,Smith
+23,205004575,3,Biology,REH,2023,Pass,F,Black,M,Morgan
+24,214848822,3,Biology,REH,2023,Pass,F,Black,F,Morgan
+25,203694971,5,Biology,REH,2023,Pass,P,Hispanic,M,Morgan
+26,203694989,4,Biology,REH,2023,Pass,P,Hispanic,M,Morgan
+27,208208967,3,Biology,REH,2023,Pass,F,Black,F,Morgan
+28,274765734,2,Biology,REH,2023,Fail,F,Black,M,Morgan
+29,204772024,3,Biology,REH,2023,Pass,F,Black,M,Morgan
+30,207903279,2,Biology,REH,2023,Fail,F,Black,M,Morgan
+31,205808363,3,Biology,REH,2023,Pass,F,Black,M,Morgan
+32,206165508,2,Biology,REH,2023,Fail,R,Black,F,Morgan
+33,203061916,4,Biology,REH,2023,Pass,F,Black,M,Morgan
+34,205041064,3,Biology,REH,2023,Pass,F,Black,F,Morgan
+35,204287536,2,Biology,REH,2023,Fail,F,Black,M,Morgan
+36,206737116,3,Biology,REH,2023,Pass,F,Black,F,Morgan
+37,219344512,2,Biology,NDHS,2023,Fail,F,Hispanic,F,Slaughter
+38,225942358,2,Biology,NDHS,2023,Fail,P,Black,F,Slaughter
+39,203372628,2,Biology,NDHS,2023,Fail,FDC,Black,F,Slaughter
+40,219263258,2,Biology,NDHS,2023,Fail,F,Black,F,Slaughter
+41,204964423,2,Biology,NDHS,2023,Fail,R,Black,M,Slaughter
+42,206404378,4,Biology,NDHS,2023,Pass,R,Black,F,Slaughter
+43,203923982,2,Biology,NDHS,2023,Fail,FDC,Black,M,Slaughter
+44,204811632,2,Biology,NDHS,2023,Fail,P,Black,F,Slaughter
+45,219498292,2,Biology,NDHS,2023,Fail,FDC,Black,F,Slaughter
+46,203871470,3,Biology,NDHS,2023,Pass,F,Black,F,Slaughter
+47,204148613,2,Biology,NDHS,2023,Fail,P,Black,M,Slaughter
+48,209778539,3,Biology,NDHS,2023,Pass,P,Black,F,Slaughter
+49,219498318,3,Biology,NDHS,2023,Pass,F,Black,F,Slaughter
+50,205214851,2,Biology,NDHS,2023,Fail,F,Black,M,Slaughter
+51,274858554,2,Biology,NDHS,2023,Fail,F,Black,F,Slaughter
+52,204737043,2,Biology,NDHS,2023,Fail,F,Black,M,Slaughter
+53,204453609,3,Biology,NDHS,2023,Pass,FDC,Black,M,Slaughter
+54,205192396,3,Biology,NDHS,2023,Pass,F,Black,M,Slaughter
+55,204303044,2,Biology,NDHS,2023,Fail,FDC,Hispanic,M,Slaughter
+56,207323221,3,Biology,NDHS,2023,Pass,FDC,Hispanic,F,Slaughter
+57,203252622,2,Biology,NDHS,2023,Fail,R,Hispanic,F,Slaughter
+58,206025421,3,Biology,NDHS,2023,Pass,F,Hispanic,F,Slaughter
+59,201827722,3,Biology,NDHS,2023,Pass,F,Black,F,Slaughter
+60,205192131,2,Biology,NDHS,2023,Fail,R,Black,M,Slaughter
+61,401000104,1,Calc AB,UDC-HS,2022,Fail,R,Black,F,Ramirez
+62,303000110,1,Calc AB,UDC-HS,2022,Fail,FDC,Black,F,Ramirez
+63,301001044,1,Calc AB,UDC-HS,2022,Fail,FDC,Hispanic,F,Ramirez
+64,301001130,2,Calc AB,UDC-HS,2022,Fail,P,Hispanic,M,Ramirez
+65,303000119,1,Calc AB,UDC-HS,2022,Fail,R,Black,F,Ramirez
+66,301001329,3,Calc AB,UDC-HS,2022,Pass,P,Black,F,Ramirez
+67,301001006,4,Calc AB,UDC-HS,2022,Pass,P,Black,M,Ramirez
+68,302001072,3,Calc AB,UDC-HS,2022,Pass,P,Black,F,Ramirez
+69,301200010,1,Calc AB,UDC-HS,2022,Fail,F,Hispanic,M,Ramirez
+70,301001091,1,Calc AB,UDC-HS,2022,Fail,P,Black,F,Ramirez
+71,301001092,1,Calc AB,UDC-HS,2022,Fail,F,Black,M,Ramirez
+72,401000101,3,Calc AB,UDC-HS,2022,Pass,F,Black,F,Ramirez
+73,301001093,1,Calc AB,UDC-HS,2022,Fail,F,Black,F,Ramirez
+74,303000131,1,Calc AB,UDC-HS,2022,Fail,R,Black,F,Ramirez
+75,142021427,1,Calc AB,UDC-HS,2022,Fail,P,Black,F,Ramirez
+76,301001053,2,Calc AB,UDC-HS,2022,Fail,F,Black,F,Ramirez
+77,301001371,4,Calc AB,UDC-HS,2022,Pass,R,Black,F,Ramirez
+78,301001162,2,Calc AB,UDC-HS,2022,Fail,R,Black,F,Ramirez
+79,303000157,1,Calc AB,UDC-HS,2022,Fail,FDC,Black,F,Ramirez
+80,303000108,4,Calc AB,UDC-HS,2022,Pass,FDC,Black,F,Ramirez
+81,303000163,1,Calc AB,UDC-HS,2022,Fail,P,Black,M,Ramirez
+82,270307333,4,Calc AB,NDHS,2022,Pass,F,Hispanic,M,Stenson
+83,274999861,5,Calc AB,NDHS,2022,Pass,R,Black,F,Stenson
+84,275078996,5,Calc AB,NDHS,2022,Pass,F,Black,M,Stenson
+85,203394838,5,Calc AB,NDHS,2022,Pass,R,Black,F,Stenson
+86,200318384,4,Calc AB,NDHS,2022,Pass,P,Black,F,Stenson
+87,203305891,4,Calc AB,NDHS,2022,Pass,F,Black,F,Stenson
+88,200052033,5,Calc AB,NDHS,2022,Pass,F,Black,M,Stenson
+89,204909022,5,Calc AB,NDHS,2022,Pass,R,Black,M,Stenson
+90,209471101,3,Calc AB,NDHS,2022,Pass,R,Hispanic,M,Stenson
+91,217156264,4,Calc AB,NDHS,2022,Pass,FDC,Black,F,Stenson
+92,202996872,3,Calc AB,NDHS,2022,Pass,R,Black,M,Stenson
+93,205727332,1,Calc AB,NDHS,2022,Fail,FDC,Black,F,Stenson
+94,303000105,5,Calc BC,UDC-HS,2022,Pass,P,Black,F,Rametti
+95,301001086,5,Calc BC,UDC-HS,2022,Pass,FDC,Black,F,Rametti
+96,303000116,2,Calc BC,UDC-HS,2022,Fail,P,Black,F,Rametti
+97,303000117,1,Calc BC,UDC-HS,2022,Fail,P,Black,F,Rametti
+98,303000023,5,Calc BC,UDC-HS,2022,Pass,F,Hispanic,F,Rametti
+99,303000132,3,Calc BC,UDC-HS,2022,Pass,F,Hispanic,M,Rametti
+100,303000133,3,Calc BC,UDC-HS,2022,Pass,FDC,Black,M,Rametti
+101,401000071,3,Calc BC,UDC-HS,2022,Pass,P,Asian,M,Rametti
+102,301001058,2,Calc BC,UDC-HS,2022,Fail,P,Black,M,Rametti
+103,301001368,4,Calc BC,UDC-HS,2022,Pass,P,Black,F,Rametti
+104,301001142,3,Calc BC,UDC-HS,2022,Pass,R,Black,F,Rametti
+105,301001066,1,Calc BC,UDC-HS,2022,Fail,P,Black,F,Rametti
+106,301001067,5,Calc BC,UDC-HS,2022,Pass,F,Black,M,Rametti
+107,301001068,5,Calc BC,UDC-HS,2022,Pass,F,Black,M,Rametti
+108,303000145,3,Calc BC,UDC-HS,2022,Pass,R,Black,M,Rametti
+109,301001108,4,Calc BC,UDC-HS,2022,Pass,F,Black,M,Rametti
+110,401000072,1,Calc BC,UDC-HS,2022,Fail,FDC,Hispanic,F,Rametti
+111,301001076,1,Calc BC,UDC-HS,2022,Fail,FDC,Black,M,Rametti
+112,303000151,2,Calc BC,UDC-HS,2022,Fail,FDC,Hispanic,F,Rametti
+113,301001309,3,Calc BC,UDC-HS,2022,Pass,FDC,Black,F,Rametti
+114,303000156,3,Calc BC,UDC-HS,2022,Pass,R,Black,F,Rametti
+115,303000165,3,Calc BC,UDC-HS,2022,Pass,R,Black,F,Rametti
+116,301200011,3,Calc BC,UDC-HS,2022,Pass,FDC,Black,F,Rametti
+117,306001101,3,Calc BC,UDC-HS,2022,Pass,F,Black,F,Rametti
+118,401000007,3,Chemistry,UDC-HS,2023,Pass,F,Black,F,Harris
+119,700000005,3,Chemistry,UDC-HS,2023,Pass,F,Hispanic,F,Harris
+120,401000012,2,Chemistry,UDC-HS,2023,Fail,F,Black,F,Harris
+121,401000102,1,Chemistry,UDC-HS,2023,Fail,R,Black,F,Harris
+122,301001369,2,Chemistry,UDC-HS,2023,Fail,P,Black,F,Harris
+123,401000031,2,Chemistry,UDC-HS,2023,Fail,FDC,Black,F,Harris
+124,306001287,1,Chemistry,UDC-HS,2023,Fail,R,Hispanic,F,Harris
+125,401000034,3,Chemistry,UDC-HS,2023,Pass,P,Black,F,Harris
+126,401000039,2,Chemistry,UDC-HS,2023,Fail,F,Black,F,Harris
+127,301001154,3,Chemistry,UDC-HS,2023,Pass,R,Black,F,Harris
+128,401000041,3,Chemistry,UDC-HS,2023,Pass,P,Hispanic,F,Harris
+129,401000042,2,Chemistry,UDC-HS,2023,Fail,P,Black,F,Harris
+130,401000045,2,Chemistry,UDC-HS,2023,Fail,F,Black,F,Harris
+131,700000041,3,Chemistry,UDC-HS,2023,Pass,F,Black,F,Harris
+132,401000049,3,Chemistry,UDC-HS,2023,Pass,R,Black,M,Harris
+133,301001138,2,Chemistry,UDC-HS,2023,Fail,FDC,Hispanic,F,Harris
+134,301001350,1,Chemistry,UDC-HS,2023,Fail,R,Black,F,Harris
+135,401000050,2,Chemistry,UDC-HS,2023,Fail,FDC,Hispanic,F,Harris
+136,700000058,2,Chemistry,UDC-HS,2023,Fail,F,Black,M,Harris
+137,303000105,4,Computer Science A,UDC-HS,2022,Pass,P,Black,F,Reddy
+138,301001086,4,Computer Science A,UDC-HS,2022,Pass,FDC,Black,F,Reddy
+139,303000023,5,Computer Science A,UDC-HS,2022,Pass,F,Hispanic,F,Reddy
+140,401000101,3,Computer Science A,UDC-HS,2022,Pass,F,Black,F,Reddy
+141,303000132,3,Computer Science A,UDC-HS,2022,Pass,F,Hispanic,M,Reddy
+142,401000071,4,Computer Science A,UDC-HS,2022,Pass,P,Asian,M,Reddy
+143,301001058,4,Computer Science A,UDC-HS,2022,Pass,P,Black,M,Reddy
+144,301001368,4,Computer Science A,UDC-HS,2022,Pass,P,Black,F,Reddy
+145,301001142,3,Computer Science A,UDC-HS,2022,Pass,R,Black,F,Reddy
+146,301001067,4,Computer Science A,UDC-HS,2022,Pass,F,Black,M,Reddy
+147,301001068,5,Computer Science A,UDC-HS,2022,Pass,F,Black,M,Reddy
+148,303000145,4,Computer Science A,UDC-HS,2022,Pass,R,Black,M,Reddy
+149,303000151,4,Computer Science A,UDC-HS,2022,Pass,FDC,Hispanic,F,Reddy
+150,306001101,4,Computer Science A,UDC-HS,2022,Pass,F,Black,F,Reddy
+151,303000023,5,English Lang and Composition,UDC-HS,2022,Pass,F,Hispanic,F,Liang
+152,204010599,2,English Lang and Composition,NDHS,2022,Fail,P,Hispanic,F,
+153,270485832,3,English Lang and Composition,NDHS,2022,Pass,P,Black,F,
+154,270081946,2,English Lang and Composition,NDHS,2022,Fail,FDC,Hispanic,M,
+155,275078996,4,English Lang and Composition,NDHS,2022,Pass,F,Black,M,
+156,275078293,2,English Lang and Composition,NDHS,2022,Fail,F,Black,F,
+157,270039415,2,English Lang and Composition,NDHS,2022,Fail,FDC,Black,F,
+158,215509670,2,English Lang and Composition,NDHS,2022,Fail,FDC,Black,F,
+159,203089842,4,English Lang and Composition,NDHS,2022,Pass,F,Black,F,
+160,274080092,2,English Lang and Composition,NDHS,2022,Fail,FDC,Black,F,
+161,201823614,2,English Lang and Composition,NDHS,2022,Fail,F,Black,F,
+162,200051324,4,English Lang and Composition,NDHS,2022,Pass,F,Black,F,
+163,206026312,2,English Lang and Composition,NDHS,2022,Fail,F,Black,F,
+164,203371976,4,English Lang and Composition,NDHS,2022,Pass,FDC,Black,F,
+165,303000105,4,English Lit and Composition,UDC-HS,2022,Pass,P,Black,F,Herrera
+166,301001086,5,English Lit and Composition,UDC-HS,2022,Pass,FDC,Black,F,Herrera
+167,303000116,3,English Lit and Composition,UDC-HS,2022,Pass,P,Black,F,Herrera
+168,301001329,4,English Lit and Composition,UDC-HS,2022,Pass,P,Black,F,Herrera
+169,302001072,3,English Lit and Composition,UDC-HS,2022,Pass,P,Black,F,Herrera
+170,303000131,2,English Lit and Composition,UDC-HS,2022,Fail,R,Black,F,Herrera
+171,303000132,3,English Lit and Composition,UDC-HS,2022,Pass,F,Hispanic,M,Herrera
+172,301001053,3,English Lit and Composition,UDC-HS,2022,Pass,F,Black,F,Herrera
+173,401000071,3,English Lit and Composition,UDC-HS,2022,Pass,P,Asian,M,Herrera
+174,301001058,3,English Lit and Composition,UDC-HS,2022,Pass,P,Black,M,Herrera
+175,301001368,2,English Lit and Composition,UDC-HS,2022,Fail,P,Black,F,Herrera
+176,301001142,2,English Lit and Composition,UDC-HS,2022,Fail,R,Black,F,Herrera
+177,301001066,3,English Lit and Composition,UDC-HS,2022,Pass,P,Black,F,Herrera
+178,301001067,4,English Lit and Composition,UDC-HS,2022,Pass,F,Black,M,Herrera
+179,301001068,5,English Lit and Composition,UDC-HS,2022,Pass,F,Black,M,Herrera
+180,303000145,3,English Lit and Composition,UDC-HS,2022,Pass,R,Black,M,Herrera
+181,401000072,3,English Lit and Composition,UDC-HS,2022,Pass,FDC,Hispanic,F,Herrera
+182,303000151,3,English Lit and Composition,UDC-HS,2022,Pass,FDC,Hispanic,F,Herrera
+183,301001309,5,English Lit and Composition,UDC-HS,2022,Pass,FDC,Black,F,Herrera
+184,303000108,2,English Lit and Composition,UDC-HS,2022,Fail,FDC,Black,F,Herrera
+185,301200011,3,English Lit and Composition,UDC-HS,2022,Pass,FDC,Black,F,Herrera
+186,306001101,3,English Lit and Composition,UDC-HS,2022,Pass,F,Black,F,Herrera
+187,700000001,5,English Lit and Composition,UDC-HS,2023,Pass,P,Black,F,Herrera
+188,401000005,4,English Lit and Composition,UDC-HS,2023,Pass,FDC,Hispanic,F,Herrera
+189,401000007,4,English Lit and Composition,UDC-HS,2023,Pass,F,Black,F,Herrera
+190,306001104,5,English Lit and Composition,UDC-HS,2023,Pass,P,Black,F,Herrera
+191,401000012,3,English Lit and Composition,UDC-HS,2023,Pass,F,Black,F,Herrera
+192,401000016,5,English Lit and Composition,UDC-HS,2023,Pass,R,Black,F,Herrera
+193,401000102,2,English Lit and Composition,UDC-HS,2023,Fail,R,Black,F,Herrera
+194,401000024,3,English Lit and Composition,UDC-HS,2023,Pass,R,Black,F,Herrera
+195,301001369,2,English Lit and Composition,UDC-HS,2023,Fail,P,Black,F,Herrera
+196,401000031,3,English Lit and Composition,UDC-HS,2023,Pass,FDC,Black,F,Herrera
+197,401000033,2,English Lit and Composition,UDC-HS,2023,Fail,F,Black,M,Herrera
+198,401000034,2,English Lit and Composition,UDC-HS,2023,Fail,P,Black,F,Herrera
+199,401000039,3,English Lit and Composition,UDC-HS,2023,Pass,F,Black,F,Herrera
+200,301001154,3,English Lit and Composition,UDC-HS,2023,Pass,R,Black,F,Herrera
+201,401000041,3,English Lit and Composition,UDC-HS,2023,Pass,P,Hispanic,F,Herrera
+202,401000043,3,English Lit and Composition,UDC-HS,2023,Pass,FDC,Black,F,Herrera
+203,700000041,3,English Lit and Composition,UDC-HS,2023,Pass,F,Black,F,Herrera
+204,700000043,3,English Lit and Composition,UDC-HS,2023,Pass,P,Black,F,Herrera
+205,401000049,3,English Lit and Composition,UDC-HS,2023,Pass,R,Black,M,Herrera
+206,401000060,3,English Lit and Composition,UDC-HS,2023,Pass,F,Hispanic,F,Herrera
+207,401000063,4,English Lit and Composition,UDC-HS,2023,Pass,FDC,Hispanic,F,Herrera
+208,700000005,4,English Lit and Composition,UDC-HS,2023,Pass,F,Hispanic,F,Herrera
+209,270307333,2,Environmental Science,NDHS,2022,Fail,F,Hispanic,M,Reese
+210,204010599,2,Environmental Science,NDHS,2022,Fail,P,Hispanic,F,Reese
+211,204845895,2,Environmental Science,NDHS,2022,Fail,F,Black,F,Reese
+212,202660890,1,Environmental Science,NDHS,2022,Fail,R,Black,F,Reese
+213,274443480,1,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+214,202934311,1,Environmental Science,NDHS,2022,Fail,P,Black,F,Reese
+215,275131837,1,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+216,203305891,3,Environmental Science,NDHS,2022,Pass,F,Black,F,Reese
+217,200052033,2,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+218,201823614,1,Environmental Science,NDHS,2022,Fail,F,Black,F,Reese
+219,204909022,4,Environmental Science,NDHS,2022,Pass,R,Black,M,Reese
+220,203371976,2,Environmental Science,NDHS,2022,Fail,FDC,Black,F,Reese
+221,274863513,2,Environmental Science,NDHS,2022,Fail,R,Black,M,Reese
+222,216224865,2,Environmental Science,NDHS,2022,Fail,R,Black,M,Reese
+223,205727332,1,Environmental Science,NDHS,2022,Fail,FDC,Black,F,Reese
+224,207774696,2,Environmental Science,NDHS,2022,Fail,P,Black,F,Reese
+225,204118467,1,US Gov and Politics,NDHS,2022,Fail,FDC,Hispanic,M,Amos
+226,200273258,3,US Gov and Politics,NDHS,2022,Pass,P,Black,M,Amos
+227,270485832,3,US Gov and Politics,NDHS,2022,Pass,P,Black,F,Amos
+228,270081946,3,US Gov and Politics,NDHS,2022,Pass,FDC,Hispanic,M,Amos
+229,275078996,4,US Gov and Politics,NDHS,2022,Pass,F,Black,M,Amos
+230,216224824,3,US Gov and Politics,NDHS,2022,Pass,P,Black,F,Amos
+231,275078293,2,US Gov and Politics,NDHS,2022,Fail,F,Black,F,Amos
+232,215509670,3,US Gov and Politics,NDHS,2022,Pass,FDC,Black,F,Amos
+233,200318384,2,US Gov and Politics,NDHS,2022,Fail,P,Black,F,Amos
+234,202918827,3,US Gov and Politics,NDHS,2022,Pass,R,Black,M,Amos
+235,270307572,3,US Gov and Politics,NDHS,2022,Pass,FDC,Black,M,Amos
+236,274080092,1,US Gov and Politics,NDHS,2022,Fail,FDC,Black,F,Amos
+237,200051324,4,US Gov and Politics,NDHS,2022,Pass,F,Black,F,Amos
+238,206165276,2,US Gov and Politics,NDHS,2022,Fail,F,Black,F,Amos
+239,204909022,4,US Gov and Politics,NDHS,2022,Pass,R,Black,M,Amos
+240,204936744,1,US Gov and Politics,NDHS,2022,Fail,FDC,Black,F,Amos
+241,275279198,3,US Gov and Politics,NDHS,2022,Pass,R,Hispanic,M,Amos
+242,205810427,3,US Gov and Politics,NDHS,2022,Pass,FDC,Black,F,Amos
+243,274863513,3,US Gov and Politics,NDHS,2022,Pass,R,Black,M,Amos
+244,202996872,3,US Gov and Politics,NDHS,2022,Pass,R,Black,M,Amos
+245,306001140,2,US History,UDC-HS,2022,Fail,F,Black,F,Peiser
+246,301001044,2,US History,UDC-HS,2022,Fail,FDC,Hispanic,F,Peiser
+247,303000116,2,US History,UDC-HS,2022,Fail,P,Black,F,Peiser
+248,303000117,2,US History,UDC-HS,2022,Fail,P,Black,F,Peiser
+249,301001089,1,US History,UDC-HS,2022,Fail,F,Black,F,Peiser
+250,301200010,3,US History,UDC-HS,2022,Pass,F,Hispanic,M,Peiser
+251,301001091,3,US History,UDC-HS,2022,Pass,P,Black,F,Peiser
+252,301001092,2,US History,UDC-HS,2022,Fail,F,Black,M,Peiser
+253,301001093,4,US History,UDC-HS,2022,Pass,F,Black,F,Peiser
+254,303000131,4,US History,UDC-HS,2022,Pass,R,Black,F,Peiser
+255,142021427,4,US History,UDC-HS,2022,Pass,P,Black,F,Peiser
+256,301001053,4,US History,UDC-HS,2022,Pass,F,Black,F,Peiser
+257,303000142,4,US History,UDC-HS,2022,Pass,P,Black,M,Peiser
+258,301001058,5,US History,UDC-HS,2022,Pass,P,Black,M,Peiser
+259,301001368,5,US History,UDC-HS,2022,Pass,P,Black,F,Peiser
+260,301001142,3,US History,UDC-HS,2022,Pass,R,Black,F,Peiser
+261,301001066,3,US History,UDC-HS,2022,Pass,P,Black,F,Peiser
+262,401000072,4,US History,UDC-HS,2022,Pass,FDC,Hispanic,F,Peiser
+263,301001309,4,US History,UDC-HS,2022,Pass,FDC,Black,F,Peiser
+264,303000156,2,US History,UDC-HS,2022,Fail,R,Black,F,Peiser
+265,303000157,3,US History,UDC-HS,2022,Pass,FDC,Black,F,Peiser
+266,303000108,3,US History,UDC-HS,2022,Pass,FDC,Black,F,Peiser
+267,301001140,4,US History,UDC-HS,2022,Pass,FDC,Black,F,Peiser
+268,301200011,5,US History,UDC-HS,2022,Pass,FDC,Black,F,Peiser
+269,306001101,5,US History,UDC-HS,2022,Pass,F,Black,F,Peiser
+270,205461395,2,US History,REH,2023,Fail,F,Black,M,McGovern
+271,204006076,1,US History,REH,2023,Fail,R,Black,M,McGovern
+272,205004575,2,US History,REH,2023,Fail,F,Black,M,McGovern
+273,204407365,2,US History,REH,2023,Fail,F,Black,M,McGovern
+274,204329361,2,US History,REH,2023,Fail,F,Black,F,McGovern
+275,214848822,3,US History,REH,2023,Pass,F,Black,F,McGovern
+276,204843601,2,US History,REH,2023,Fail,F,Black,M,McGovern
+277,203694971,4,US History,REH,2023,Pass,P,Hispanic,M,McGovern
+278,203694989,4,US History,REH,2023,Pass,P,Hispanic,M,McGovern
+279,203571559,1,US History,REH,2023,Fail,F,Black,F,McGovern
+280,206397622,1,US History,REH,2023,Fail,F,Black,M,McGovern
+281,214892051,2,US History,REH,2023,Fail,F,Black,F,McGovern
+282,204373591,1,US History,REH,2023,Fail,R,Black,F,McGovern
+283,205909583,2,US History,REH,2023,Fail,F,Black,M,McGovern
+284,208208967,5,US History,REH,2023,Pass,F,Black,F,McGovern
+285,204964902,1,US History,REH,2023,Fail,R,Black,F,McGovern
+286,274765734,2,US History,REH,2023,Fail,F,Black,M,McGovern
+287,268864865,1,US History,REH,2023,Fail,F,Black,F,McGovern
+288,204772024,4,US History,REH,2023,Pass,F,Black,M,McGovern
+289,207903279,2,US History,REH,2023,Fail,F,Black,M,McGovern
+290,205808363,2,US History,REH,2023,Fail,F,Black,M,McGovern
+291,206165508,1,US History,REH,2023,Fail,R,Black,F,McGovern
+292,205056336,3,US History,REH,2023,Pass,F,Asian,M,McGovern
+293,203061916,4,US History,REH,2023,Pass,F,Black,M,McGovern
+294,205376163,3,US History,REH,2023,Pass,F,Black,M,McGovern
+295,206441545,1,US History,REH,2023,Fail,F,Black,F,McGovern
+296,205192107,3,US History,REH,2023,Pass,P,Black,M,McGovern
+297,205041064,3,US History,REH,2023,Pass,F,Black,F,McGovern
+298,207907494,3,US History,REH,2023,Pass,F,Hispanic,M,McGovern
+299,204287536,1,US History,REH,2023,Fail,F,Black,M,McGovern
+300,206737116,3,US History,REH,2023,Pass,F,Black,F,McGovern
+301,204111702,2,US History,REH,2023,Fail,P,Black,M,McGovern
+302,206344277,2,US History,REH,2023,Fail,F,Black,F,McGovern
+303,205174782,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+304,225942358,3,US History,NDHS,2023,Pass,P,Black,F,Lee
+305,219263258,4,US History,NDHS,2023,Pass,F,Black,F,Lee
+306,206404378,3,US History,NDHS,2023,Pass,R,Black,F,Lee
+307,274307347,2,US History,NDHS,2023,Fail,F,Hispanic,F,Lee
+308,205948284,1,US History,NDHS,2023,Fail,F,Black,F,Lee
+309,209444785,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+310,206578197,1,US History,NDHS,2023,Fail,F,Black,M,Lee
+311,204657266,2,US History,NDHS,2023,Fail,FDC,Black,M,Lee
+312,270039183,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+313,219343712,2,US History,NDHS,2023,Fail,F,Black,F,Lee
+314,206110421,2,US History,NDHS,2023,Fail,F,Black,M,Lee
+315,203923982,2,US History,NDHS,2023,Fail,FDC,Black,M,Lee
+316,203871470,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+317,204148613,2,US History,NDHS,2023,Fail,P,Black,M,Lee
+318,209778539,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+319,219498318,2,US History,NDHS,2023,Fail,F,Black,F,Lee
+320,205214851,1,US History,NDHS,2023,Fail,F,Black,M,Lee
+321,205593676,3,US History,NDHS,2023,Pass,FDC,Hispanic,F,Lee
+322,274858554,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+323,204258966,3,US History,NDHS,2023,Pass,FDC,Hispanic,F,Lee
+324,275049849,1,US History,NDHS,2023,Fail,P,Hispanic,F,Lee
+325,207323221,2,US History,NDHS,2023,Fail,FDC,Hispanic,F,Lee
+326,206025421,3,US History,NDHS,2023,Pass,F,Hispanic,F,Lee
+327,205929656,2,US History,NDHS,2023,Fail,FDC,Hispanic,M,Lee
+328,201827722,4,US History,NDHS,2023,Pass,F,Black,F,Lee
+329,301001259,3,World History,UDC-HS,2024,Pass,FDC,Black,M,Maestas
+330,301001262,3,World History,UDC-HS,2024,Pass,P,Black,F,Maestas
+331,301001265,3,World History,UDC-HS,2024,Pass,FDC,Black,M,Maestas
+332,301001198,2,World History,UDC-HS,2024,Fail,R,Black,F,Maestas
+333,301001344,5,World History,UDC-HS,2024,Pass,P,Black,M,Maestas
+334,303001210,5,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+335,303001004,2,World History,UDC-HS,2024,Fail,P,Black,F,Maestas
+336,306001155,3,World History,UDC-HS,2024,Pass,P,Black,M,Maestas
+337,305001462,3,World History,UDC-HS,2024,Pass,P,Black,M,Maestas
+338,700000026,2,World History,UDC-HS,2024,Fail,FDC,Hispanic,F,Maestas
+339,301001208,2,World History,UDC-HS,2024,Fail,FDC,Black,F,Maestas
+340,301001281,2,World History,UDC-HS,2024,Fail,FDC,Hispanic,M,Maestas
+341,303001002,3,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+342,306001136,3,World History,UDC-HS,2024,Pass,F,Black,M,Maestas
+343,301001284,3,World History,UDC-HS,2024,Pass,F,Black,F,Maestas
+344,306001126,2,World History,UDC-HS,2024,Fail,R,Black,F,Maestas
+345,301001215,2,World History,UDC-HS,2024,Fail,F,Black,F,Maestas
+346,301001372,5,World History,UDC-HS,2024,Pass,F,Black,F,Maestas
+347,301001290,3,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+348,301001293,2,World History,UDC-HS,2024,Fail,P,Black,M,Maestas
+349,301001219,3,World History,UDC-HS,2024,Pass,F,Black,M,Maestas
+350,301001296,2,World History,UDC-HS,2024,Fail,P,Black,F,Maestas
+351,8268663994,2,World History,UDC-HS,2024,Fail,FDC,Black,F,Maestas
+352,301001226,3,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+353,301001227,3,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+354,301001300,3,World History,UDC-HS,2024,Pass,P,Hispanic,M,Maestas
+355,301001305,1,World History,UDC-HS,2024,Fail,P,Black,F,Maestas
+356,301001307,3,World History,UDC-HS,2024,Pass,FDC,Black,F,Maestas
+357,301001308,3,World History,UDC-HS,2024,Pass,P,Black,M,Maestas
+358,301001240,2,World History,UDC-HS,2024,Fail,P,Black,F,Maestas
+359,301001244,1,World History,UDC-HS,2024,Fail,R,Black,F,Maestas
+360,301001311,3,World History,UDC-HS,2024,Pass,F,Black,F,Maestas
+361,305001329,3,World History,UDC-HS,2024,Pass,P,Black,M,Maestas
+362,301001432,3,World History,UDC-HS,2024,Pass,FDC,Black,M,Maestas
+363,301001250,3,World History,UDC-HS,2024,Pass,R,Black,F,Maestas
+364,301001251,4,World History,UDC-HS,2024,Pass,F,Black,M,Maestas
+365,301001253,3,World History,UDC-HS,2024,Pass,P,Black,F,Maestas
+366,306001122,3,World History,UDC-HS,2024,Pass,F,Black,M,Maestas
+367,301001257,3,World History,UDC-HS,2024,Pass,FDC,Black,F,Maestas
+368,301001324,2,World History,UDC-HS,2024,Fail,P,Black,F,Maestas
+369,301001327,2,World History,UDC-HS,2024,Fail,FDC,Black,M,Maestas
+370,306001132,3,World History,UDC-HS,2024,Pass,F,Black,M,Maestas
+371,209472695,3,World History,REH,2024,Pass,R,Black,M,Oktani
+372,209371715,2,World History,REH,2024,Fail,P,Black,F,Oktani
+373,206661027,2,World History,REH,2024,Fail,F,Black,F,Oktani
+374,205771157,4,World History,REH,2024,Pass,F,Black,F,Oktani
+375,206707564,3,World History,REH,2024,Pass,R,Black,F,Oktani
+376,204405351,1,World History,REH,2024,Fail,R,Black,F,Oktani
+377,206706483,3,World History,REH,2024,Pass,F,Black,F,Oktani
+378,206252132,2,World History,REH,2024,Fail,F,Black,M,Oktani
+379,205075369,2,World History,REH,2024,Fail,F,Hispanic,M,Oktani
+380,207274473,2,World History,REH,2024,Fail,F,Black,F,Oktani
+381,204899629,1,World History,REH,2024,Fail,R,Black,F,Oktani
+382,204808745,1,World History,REH,2024,Fail,R,Black,F,Oktani
+383,207396946,2,World History,REH,2024,Fail,F,Hispanic,F,Oktani
+384,207928268,3,World History,REH,2024,Pass,F,Black,M,Oktani
+385,206320202,3,World History,REH,2024,Pass,F,Black,M,Oktani
+386,203108428,2,World History,REH,2024,Fail,FDC,Black,M,Oktani
+387,205166911,1,World History,REH,2024,Fail,F,Black,F,Oktani
+388,205284250,1,World History,REH,2024,Fail,F,Black,F,Oktani
+389,208044636,2,World History,REH,2024,Fail,F,Black,M,Oktani
+390,206976425,2,World History,REH,2024,Fail,F,Black,M,Oktani
+391,206687774,2,World History,REH,2024,Fail,F,Hispanic,M,Oktani
+392,206635062,2,World History,REH,2024,Fail,F,Black,F,Oktani
+393,205707052,4,World History,REH,2024,Pass,P,Black,F,Oktani
+394,220033542,2,World History,REH,2024,Fail,F,Black,M,Oktani
+395,208702977,3,World History,REH,2024,Pass,F,Black,F,Oktani
+396,206535304,1,World History,REH,2024,Fail,F,Black,M,Oktani
+397,205490840,4,World History,REH,2024,Pass,F,Black,M,Oktani
+398,209554005,1,World History,REH,2024,Fail,R,Black,M,Oktani
+399,208115246,4,World History,REH,2024,Pass,F,Hispanic,M,Oktani
+400,208192104,1,World History,REH,2024,Fail,F,Black,M,Oktani
+401,206660961,3,World History,REH,2024,Pass,R,Black,M,Oktani
+402,204813539,2,World History,REH,2024,Fail,F,Black,M,Oktani
+403,206605677,1,World History,REH,2024,Fail,R,Black,F,Oktani
+404,206661092,1,World History,REH,2024,Fail,F,Black,F,Oktani
+405,208080606,3,World History,REH,2024,Pass,F,Hispanic,F,Oktani
+406,206765570,2,World History,REH,2024,Fail,F,Black,F,Oktani
+407,204453781,1,World History,REH,2024,Fail,F,Black,M,Oktani
+408,203923867,1,World History,REH,2024,Fail,F,Black,M,Oktani
+409,206406126,3,World History,REH,2024,Pass,R,Black,F,Oktani
+410,215898867,2,World History,REH,2024,Fail,F,Hispanic,F,Oktani
+411,206560302,3,World History,REH,2024,Pass,R,Black,M,Oktani
+412,270630593,1,World History,REH,2024,Fail,F,Black,F,Oktani
+413,207472770,2,World History,REH,2024,Fail,R,Black,F,Oktani
+414,206320681,2,World History,REH,2024,Fail,R,Black,M,Oktani
+415,204228225,4,World History,REH,2024,Pass,R,Black,M,Oktani
+416,205707094,1,World History,REH,2024,Fail,P,Black,F,Oktani
+417,219758430,3,World History,REH,2024,Pass,P,Black,M,Oktani
+418,205763048,1,World History,REH,2024,Fail,F,Hispanic,F,Oktani
+419,206424665,4,World History,REH,2024,Pass,F,Black,M,Oktani
+420,204169650,4,World History,REH,2024,Pass,F,Black,M,Oktani
+421,206314502,2,World History,REH,2024,Fail,R,Black,F,Oktani
+422,204778518,2,World History,REH,2024,Fail,P,Black,F,Oktani
+423,206830523,2,World History,REH,2024,Fail,R,Black,M,Oktani
+424,209376276,2,World History,REH,2024,Fail,F,Black,F,Oktani
+425,221282155,3,World History,REH,2024,Pass,F,Black,F,Oktani
+426,206364572,1,World History,REH,2024,Fail,R,Black,F,Oktani
+427,203755657,2,World History,REH,2024,Fail,F,Black,F,Oktani
+428,208044743,3,World History,REH,2024,Pass,F,Black,M,Oktani
+429,206316473,2,World History,REH,2023,Fail,F,Black,F,Oktani
+430,207460700,2,World History,NDHS,2024,Fail,F,Hispanic,F,Monteiro
+431,206579286,2,World History,NDHS,2024,Fail,F,Black,M,Monteiro
+432,206987935,2,World History,NDHS,2024,Fail,F,Hispanic,F,Monteiro
+433,206283707,4,World History,NDHS,2024,Pass,R,Black,M,Monteiro
+434,206811192,3,World History,NDHS,2024,Pass,F,Black,F,Monteiro
+435,206534661,2,World History,NDHS,2024,Fail,P,Black,F,Monteiro
+436,203733670,2,World History,NDHS,2024,Fail,FDC,Hispanic,M,Monteiro
+437,206320210,3,World History,NDHS,2024,Pass,F,Black,F,Monteiro
+438,205432461,2,World History,NDHS,2024,Fail,FDC,Black,F,Monteiro
+439,205413693,2,World History,NDHS,2024,Fail,FDC,Hispanic,M,Monteiro
+440,206577041,1,World History,NDHS,2024,Fail,R,Hispanic,M,Monteiro
+441,204207054,3,World History,NDHS,2024,Pass,FDC,Hispanic,M,Monteiro
+442,204872006,3,World History,NDHS,2024,Pass,FDC,Black,M,Monteiro
+443,220253769,2,World History,NDHS,2024,Fail,P,Black,M,Monteiro
+444,219670783,3,World History,NDHS,2024,Pass,P,Black,F,Monteiro
+445,220253777,3,World History,NDHS,2024,Pass,F,Black,M,Monteiro
+446,219846581,4,World History,NDHS,2024,Pass,FDC,Hispanic,F,Monteiro
+447,205905441,3,World History,NDHS,2024,Pass,P,Black,F,Monteiro
+448,209983188,2,World History,NDHS,2024,Fail,FDC,Hispanic,F,Monteiro
+449,220253785,2,World History,NDHS,2024,Fail,FDC,Black,F,Monteiro
+450,206576910,3,World History,NDHS,2024,Pass,FDC,Hispanic,F,Monteiro
+451,206605719,3,World History,NDHS,2024,Pass,FDC,Black,M,Monteiro
+452,206576837,2,World History,NDHS,2024,Fail,FDC,Hispanic,M,Monteiro
+453,206578999,2,World History,NDHS,2024,Fail,FDC,Black,F,Monteiro
+454,206707168,2,World History,NDHS,2024,Fail,F,Black,F,Monteiro
+455,205365364,2,World History,NDHS,2024,Fail,FDC,Black,F,Monteiro
+456,270307333,1,Biology,NDHS,2022,Fail,F,Hispanic,M,Slaughter
+457,274999861,2,Biology,NDHS,2022,Fail,R,Black,F,Slaughter
+458,200273258,1,Biology,NDHS,2022,Fail,P,Black,M,Slaughter
+459,204845895,1,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+460,203931415,2,Biology,NDHS,2022,Fail,F,Black,M,Slaughter
+461,270485832,2,Biology,NDHS,2022,Fail,P,Black,F,Slaughter
+462,270081946,2,Biology,NDHS,2022,Fail,FDC,Hispanic,M,Slaughter
+463,275078996,3,Biology,NDHS,2022,Pass,F,Black,M,Slaughter
+464,203394838,2,Biology,NDHS,2022,Fail,R,Black,F,Slaughter
+465,275078293,2,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+466,270039415,1,Biology,NDHS,2022,Fail,FDC,Black,F,Slaughter
+467,203089842,2,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+468,203305891,2,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+469,200051324,2,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+470,206026312,2,Biology,NDHS,2022,Fail,F,Black,F,Slaughter
+471,204909022,3,Biology,NDHS,2022,Pass,R,Black,M,Slaughter
+472,205192396,3,Biology,NDHS,2023,Pass,F,Black,M,Slaughter
+473,275279198,2,Biology,NDHS,2022,Fail,R,Hispanic,M,Slaughter
+474,205810427,2,Biology,NDHS,2022,Fail,FDC,Black,F,Slaughter
+475,203023718,2,Biology,NDHS,2022,Fail,P,Black,F,Slaughter
+476,217156264,2,Biology,NDHS,2022,Fail,FDC,Black,F,Slaughter
+477,202996872,2,Biology,NDHS,2022,Fail,R,Black,M,Slaughter
+478,205727332,2,Biology,NDHS,2022,Fail,FDC,Black,F,Slaughter
+479,207774696,2,Biology,NDHS,2022,Fail,P,Black,F,Slaughter
+480,215509670,2,Biology,NDHS,2022,Fail,FDC,Black,F,Slaughter
+481,303000105,5,English Lang and Composition,UDC-HS,2022,Pass,P,Black,F,Liang
+482,301001086,4,English Lang and Composition,UDC-HS,2022,Pass,FDC,Black,F,Liang
+483,303000108,3,English Lang and Composition,UDC-HS,2022,Pass,FDC,Black,F,Liang
+484,303000116,3,English Lang and Composition,UDC-HS,2022,Pass,P,Black,F,Liang
+485,301001329,3,English Lang and Composition,UDC-HS,2022,Pass,P,Black,F,Liang
+486,302001072,3,English Lang and Composition,UDC-HS,2022,Pass,P,Black,F,Liang
+487,303000131,2,English Lang and Composition,UDC-HS,2022,Fail,R,Black,F,Liang
+488,303000132,4,English Lang and Composition,UDC-HS,2022,Pass,F,Hispanic,M,Liang
+489,301001053,3,English Lang and Composition,UDC-HS,2022,Pass,F,Black,F,Liang
+490,401000071,3,English Lang and Composition,UDC-HS,2022,Pass,P,Asian,M,Liang
+491,301001058,4,English Lang and Composition,UDC-HS,2022,Pass,P,Black,M,Liang
+492,301001368,2,English Lang and Composition,UDC-HS,2022,Fail,P,Black,F,Liang
+493,301001142,2,English Lang and Composition,UDC-HS,2022,Fail,R,Black,F,Liang
+494,301001066,2,English Lang and Composition,UDC-HS,2022,Fail,P,Black,F,Liang
+495,301001067,4,English Lang and Composition,UDC-HS,2022,Pass,F,Black,M,Liang
+496,401000072,3,English Lang and Composition,UDC-HS,2022,Pass,FDC,Hispanic,F,Liang
+497,301001309,3,English Lang and Composition,UDC-HS,2022,Pass,FDC,Black,F,Liang
+498,301200011,4,English Lang and Composition,UDC-HS,2022,Pass,FDC,Black,F,Liang
+499,306001101,3,English Lang and Composition,UDC-HS,2022,Pass,F,Black,F,Liang
+500,301001068,5,English Lang and Composition,UDC-HS,2022,Pass,F,Black,M,Liang
+501,303000145,4,English Lang and Composition,UDC-HS,2022,Pass,R,Black,M,Liang
+502,204118467,2,US History,NDHS,2022,Fail,FDC,Hispanic,M,Lee
+503,270307333,3,US History,NDHS,2022,Pass,F,Hispanic,M,Lee
+504,204010599,2,US History,NDHS,2022,Fail,P,Hispanic,F,Lee
+505,274999861,2,US History,NDHS,2022,Fail,R,Black,F,Lee
+506,204845895,2,US History,NDHS,2022,Fail,F,Black,F,Lee
+507,270485832,2,US History,NDHS,2022,Fail,P,Black,F,Lee
+508,270081946,2,US History,NDHS,2022,Fail,FDC,Hispanic,M,Lee
+509,275078996,4,US History,NDHS,2022,Pass,F,Black,M,Lee
+510,204528475,2,US History,NDHS,2022,Fail,R,Hispanic,M,Lee
+511,202660890,1,US History,NDHS,2022,Fail,R,Black,F,Lee
+512,274443480,1,US History,NDHS,2022,Fail,F,Black,M,Lee
+513,273740647,2,US History,NDHS,2022,Fail,FDC,Hispanic,F,Lee
+514,203394838,2,US History,NDHS,2022,Fail,R,Black,F,Lee
+515,202934311,1,US History,NDHS,2022,Fail,P,Black,F,Lee
+516,216224824,3,US History,NDHS,2022,Pass,P,Black,F,Lee
+517,275078293,1,US History,NDHS,2022,Fail,F,Black,F,Lee
+518,270039415,2,US History,NDHS,2022,Fail,FDC,Black,F,Lee
+519,268258852,3,US History,NDHS,2022,Pass,R,Black,M,Lee
+520,200318384,3,US History,NDHS,2022,Pass,P,Black,F,Lee
+521,275131837,2,US History,NDHS,2022,Fail,F,Black,M,Lee
+522,203089842,3,US History,NDHS,2022,Pass,F,Black,F,Lee
+523,203305891,3,US History,NDHS,2022,Pass,F,Black,F,Lee
+524,202918827,3,US History,NDHS,2022,Pass,R,Black,M,Lee
+525,270307572,4,US History,NDHS,2022,Pass,FDC,Black,M,Lee
+526,274080092,2,US History,NDHS,2022,Fail,FDC,Black,F,Lee
+527,201823614,1,US History,NDHS,2022,Fail,F,Black,F,Lee
+528,208225839,2,US History,NDHS,2022,Fail,P,Black,M,Lee
+529,200051324,5,US History,NDHS,2022,Pass,F,Black,F,Lee
+530,206026312,2,US History,NDHS,2022,Fail,F,Black,F,Lee
+531,204909022,3,US History,NDHS,2022,Pass,R,Black,M,Lee
+532,203371976,2,US History,NDHS,2022,Fail,FDC,Black,F,Lee
+533,205192396,2,US History,NDHS,2023,Fail,F,Black,M,Lee
+534,275279198,4,US History,NDHS,2022,Pass,R,Hispanic,M,Lee
+535,205810427,3,US History,NDHS,2022,Pass,FDC,Black,F,Lee
+536,274561943,2,US History,NDHS,2022,Fail,FDC,Hispanic,M,Lee
+537,209471101,2,US History,NDHS,2022,Fail,R,Hispanic,M,Lee
+538,203023718,4,US History,NDHS,2022,Pass,P,Black,F,Lee
+539,217156264,1,US History,NDHS,2022,Fail,FDC,Black,F,Lee
+540,274863513,3,US History,NDHS,2022,Pass,R,Black,M,Lee
+541,202996872,2,US History,NDHS,2022,Fail,R,Black,M,Lee
+542,205727332,3,US History,NDHS,2022,Pass,FDC,Black,F,Lee
+543,207774696,2,US History,NDHS,2022,Fail,P,Black,F,Lee
+544,215509670,3,US History,NDHS,2022,Pass,FDC,Black,F,Lee
+545,206165276,2,US History,NDHS,2022,Fail,F,Black,F,Lee
+546,271100018,1,US History,NDHS,2022,Fail,P,Hispanic,F,Lee
+547,305001360,3,World History,UDC-HS,2023,Pass,FDC,Black,F,Maestas
+548,700000001,4,World History,UDC-HS,2023,Pass,P,Black,F,Maestas
+549,205174782,3,World History,NDHS,2023,Pass,F,Black,F,Monteiro
+550,401000016,4,World History,UDC-HS,2023,Pass,R,Black,F,Maestas
+551,206404378,3,World History,NDHS,2023,Pass,R,Black,F,Monteiro
+552,401000024,2,World History,UDC-HS,2023,Fail,R,Black,F,Maestas
+553,700000023,2,World History,UDC-HS,2023,Fail,R,Black,F,Maestas
+554,401000031,2,World History,UDC-HS,2023,Fail,FDC,Black,F,Maestas
+555,401000033,3,World History,UDC-HS,2023,Pass,F,Black,M,Maestas
+556,305001370,2,World History,UDC-HS,2023,Fail,P,Black,F,Maestas
+557,401000039,3,World History,UDC-HS,2023,Pass,F,Black,F,Maestas
+558,301001154,3,World History,UDC-HS,2023,Pass,R,Black,F,Maestas
+559,401000043,3,World History,UDC-HS,2023,Pass,FDC,Black,F,Maestas
+560,219498318,1,World History,NDHS,2023,Fail,F,Black,F,Monteiro
+561,205593676,1,World History,NDHS,2023,Fail,FDC,Hispanic,F,Monteiro
+562,274858554,1,World History,NDHS,2023,Fail,F,Black,F,Monteiro
+563,700000043,3,World History,UDC-HS,2023,Pass,P,Black,F,Maestas
+564,401000048,2,World History,UDC-HS,2023,Fail,R,Black,M,Maestas
+565,401000049,4,World History,UDC-HS,2023,Pass,R,Black,M,Maestas
+566,204258966,3,World History,NDHS,2023,Pass,FDC,Hispanic,F,Monteiro
+567,302001007,3,World History,UDC-HS,2023,Pass,F,Black,F,Maestas
+568,302001008,3,World History,UDC-HS,2023,Pass,F,Black,M,Maestas
+569,201827722,3,World History,NDHS,2023,Pass,F,Black,F,Monteiro
+570,401000063,4,World History,UDC-HS,2023,Pass,FDC,Hispanic,F,Maestas
+571,205461395,2,World History,REH,2023,Fail,F,Black,M,Oktani
+572,204006076,1,World History,REH,2023,Fail,R,Black,M,Oktani
+573,205004575,4,World History,REH,2023,Pass,F,Black,M,Oktani
+574,204611578,2,World History,REH,2023,Fail,R,Black,M,Oktani
+575,204407365,1,World History,REH,2023,Fail,F,Black,M,Oktani
+576,204329361,3,World History,REH,2023,Pass,F,Black,F,Oktani
+577,214848822,3,World History,REH,2023,Pass,F,Black,F,Oktani
+578,204843601,3,World History,REH,2023,Pass,F,Black,M,Oktani
+579,204899629,2,World History,REH,2024,Fail,R,Black,F,Oktani
+580,203694971,4,World History,REH,2023,Pass,P,Hispanic,M,Oktani
+581,203694989,4,World History,REH,2023,Pass,P,Hispanic,M,Oktani
+582,203571559,2,World History,REH,2023,Fail,F,Black,F,Oktani
+583,214892051,3,World History,REH,2023,Pass,F,Black,F,Oktani
+584,204373591,1,World History,REH,2023,Fail,R,Black,F,Oktani
+585,205909583,3,World History,REH,2023,Pass,F,Black,M,Oktani
+586,208208967,3,World History,REH,2023,Pass,F,Black,F,Oktani
+587,204964902,2,World History,REH,2023,Fail,R,Black,F,Oktani
+588,274765734,2,World History,REH,2023,Fail,F,Black,M,Oktani
+589,268864865,2,World History,REH,2023,Fail,F,Black,F,Oktani
+590,204772024,4,World History,REH,2023,Pass,F,Black,M,Oktani
+591,207903279,3,World History,REH,2023,Pass,F,Black,M,Oktani
+592,205808363,3,World History,REH,2023,Pass,F,Black,M,Oktani
+593,206165508,1,World History,REH,2023,Fail,R,Black,F,Oktani
+594,205056336,3,World History,REH,2023,Pass,F,Asian,M,Oktani
+595,203061916,3,World History,REH,2023,Pass,F,Black,M,Oktani
+596,205376163,3,World History,REH,2023,Pass,F,Black,M,Oktani
+597,206441545,2,World History,REH,2023,Fail,F,Black,F,Oktani
+598,205192107,3,World History,REH,2023,Pass,P,Black,M,Oktani
+599,205041064,2,World History,REH,2023,Fail,F,Black,F,Oktani
+600,207907494,3,World History,REH,2023,Pass,F,Hispanic,M,Oktani
+601,204287536,2,World History,REH,2023,Fail,F,Black,M,Oktani
+602,205904881,3,World History,REH,2024,Pass,F,Black,M,Oktani
+603,204111702,2,World History,REH,2023,Fail,P,Black,M,Oktani
+604,206737116,4,World History,REH,2023,Pass,F,Black,F,Oktani
+605,206344277,2,World History,REH,2023,Fail,F,Black,F,Oktani
+606,206316473,1,World History,REH,2023,Fail,F,Black,F,Oktani
+607,303000116,1,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+608,301001089,1,World History,UDC-HS,2022,Fail,F,Black,F,Maestas
+609,301001092,1,World History,UDC-HS,2022,Fail,F,Black,M,Maestas
+610,303000131,1,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+611,142021427,1,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+612,303000142,1,World History,UDC-HS,2022,Fail,P,Black,M,Maestas
+613,301001371,1,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+614,301001155,1,World History,UDC-HS,2022,Fail,P,Black,M,Maestas
+615,306001140,2,World History,UDC-HS,2022,Fail,F,Black,F,Maestas
+616,303000119,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+617,301200010,2,World History,UDC-HS,2022,Fail,F,Hispanic,M,Maestas
+618,301001091,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+619,302001001,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+620,301001053,2,World History,UDC-HS,2022,Fail,F,Black,F,Maestas
+621,301001058,2,World History,UDC-HS,2022,Fail,P,Black,M,Maestas
+622,301001368,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+623,301001142,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+624,301001066,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+625,303000145,2,World History,UDC-HS,2022,Fail,R,Black,M,Maestas
+626,301001108,2,World History,UDC-HS,2022,Fail,F,Black,M,Maestas
+627,303000151,2,World History,UDC-HS,2022,Fail,FDC,Hispanic,F,Maestas
+628,303000108,2,World History,UDC-HS,2022,Fail,FDC,Black,F,Maestas
+629,301001140,2,World History,UDC-HS,2022,Fail,FDC,Black,F,Maestas
+630,301200011,2,World History,UDC-HS,2022,Fail,FDC,Black,F,Maestas
+631,303000105,3,World History,UDC-HS,2022,Pass,P,Black,F,Maestas
+632,301001329,3,World History,UDC-HS,2022,Pass,P,Black,F,Maestas
+633,301001093,3,World History,UDC-HS,2022,Pass,F,Black,F,Maestas
+634,303000132,3,World History,UDC-HS,2022,Pass,F,Hispanic,M,Maestas
+635,401000071,3,World History,UDC-HS,2022,Pass,P,Asian,M,Maestas
+636,301001067,3,World History,UDC-HS,2022,Pass,F,Black,M,Maestas
+637,301001068,3,World History,UDC-HS,2022,Pass,F,Black,M,Maestas
+638,301001076,3,World History,UDC-HS,2022,Pass,FDC,Black,M,Maestas
+639,306001101,3,World History,UDC-HS,2022,Pass,F,Black,F,Maestas
+640,301001086,4,World History,UDC-HS,2022,Pass,FDC,Black,F,Maestas
+641,301001309,4,World History,UDC-HS,2022,Pass,FDC,Black,F,Maestas
+642,209778539,3,Biology,NDHS,2023,Pass,P,Black,F,Slaughter
+643,219498318,3,Biology,NDHS,2023,Pass,F,Black,F,Slaughter
+644,205214851,2,Biology,NDHS,2023,Fail,F,Black,M,Slaughter
+645,274858554,2,Biology,NDHS,2023,Fail,F,Black,F,Slaughter
+646,204737043,2,Biology,NDHS,2023,Fail,F,Black,M,Slaughter
+647,204453609,3,Biology,NDHS,2023,Pass,FDC,Black,M,Slaughter
+648,205192396,3,Biology,NDHS,2023,Pass,F,Black,M,Slaughter
+649,204303044,2,Biology,NDHS,2023,Fail,FDC,Hispanic,M,Slaughter
+650,207323221,3,Biology,NDHS,2023,Pass,FDC,Hispanic,F,Slaughter
+651,203252622,2,Biology,NDHS,2023,Fail,R,Hispanic,F,Slaughter
+652,303000119,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+653,301200010,2,World History,UDC-HS,2022,Fail,F,Hispanic,M,Maestas
+654,301001091,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+655,302001001,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+656,301001053,2,World History,UDC-HS,2022,Fail,F,Black,F,Maestas
+657,301001058,2,World History,UDC-HS,2022,Fail,P,Black,M,Maestas
+658,301001368,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+659,301001142,2,World History,UDC-HS,2022,Fail,R,Black,F,Maestas
+660,301001066,2,World History,UDC-HS,2022,Fail,P,Black,F,Maestas
+661,303000145,2,World History,UDC-HS,2022,Fail,R,Black,M,Maestas
+662,301001108,2,World History,UDC-HS,2022,Fail,F,Black,M,Maestas
+663,303000151,2,World History,UDC-HS,2022,Fail,FDC,Hispanic,F,Maestas
+664,303000108,2,World History,UDC-HS,2022,Fail,FDC,Black,F,Maestas
+665,301001140,2,World History,UDC-HS,2022,Fail,FDC,Black,F,Maestas
+666,202996872,2,US History,NDHS,2022,Fail,R,Black,M,Lee
+667,205727332,3,US History,NDHS,2022,Pass,FDC,Black,F,Lee
+668,207774696,2,US History,NDHS,2022,Fail,P,Black,F,Lee
+669,215509670,3,US History,NDHS,2022,Pass,FDC,Black,F,Lee
+670,206165276,2,US History,NDHS,2022,Fail,F,Black,F,Lee
+671,271100018,1,US History,NDHS,2022,Fail,P,Hispanic,F,Lee
+672,305001360,3,World History,UDC-HS,2023,Pass,FDC,Black,F,Maestas
+673,700000001,4,World History,UDC-HS,2023,Pass,P,Black,F,Maestas
+674,205174782,3,World History,NDHS,2023,Pass,F,Black,F,Monteiro
+675,401000016,4,World History,UDC-HS,2023,Pass,R,Black,F,Maestas
+676,206404378,3,World History,NDHS,2023,Pass,R,Black,F,Monteiro
+677,401000024,2,World History,UDC-HS,2023,Fail,R,Black,F,Maestas
+678,700000023,2,World History,UDC-HS,2023,Fail,R,Black,F,Maestas
+679,401000031,2,World History,UDC-HS,2023,Fail,FDC,Black,F,Maestas
+680,401000043,3,English Lit and Composition,UDC-HS,2023,Pass,FDC,Black,F,Herrera
+681,700000041,3,English Lit and Composition,UDC-HS,2023,Pass,F,Black,F,Herrera
+682,700000043,3,English Lit and Composition,UDC-HS,2023,Pass,P,Black,F,Herrera
+683,401000049,3,English Lit and Composition,UDC-HS,2023,Pass,R,Black,M,Herrera
+684,401000060,3,English Lit and Composition,UDC-HS,2023,Pass,F,Hispanic,F,Herrera
+685,401000063,4,English Lit and Composition,UDC-HS,2023,Pass,FDC,Hispanic,F,Herrera
+686,700000005,4,English Lit and Composition,UDC-HS,2023,Pass,F,Hispanic,F,Herrera
+687,270307333,2,Environmental Science,NDHS,2022,Fail,F,Hispanic,M,Reese
+688,204010599,2,Environmental Science,NDHS,2022,Fail,P,Hispanic,F,Reese
+689,204845895,2,Environmental Science,NDHS,2022,Fail,F,Black,F,Reese
+690,202660890,1,Environmental Science,NDHS,2022,Fail,R,Black,F,Reese
+691,274443480,1,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+692,202934311,1,Environmental Science,NDHS,2022,Fail,P,Black,F,Reese
+693,275131837,1,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+694,203305891,3,Environmental Science,NDHS,2022,Pass,F,Black,F,Reese
+695,200052033,2,Environmental Science,NDHS,2022,Fail,F,Black,M,Reese
+696,201823614,1,Environmental Science,NDHS,2022,Fail,F,Black,F,Reese
+697,204909022,4,Environmental Science,NDHS,2022,Pass,R,Black,M,Reese
+698,205174782,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+699,225942358,3,US History,NDHS,2023,Pass,P,Black,F,Lee
+700,219263258,4,US History,NDHS,2023,Pass,F,Black,F,Lee
+701,206404378,3,US History,NDHS,2023,Pass,R,Black,F,Lee
+702,274307347,2,US History,NDHS,2023,Fail,F,Hispanic,F,Lee
+703,205948284,1,US History,NDHS,2023,Fail,F,Black,F,Lee
+704,209444785,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+705,206578197,1,US History,NDHS,2023,Fail,F,Black,M,Lee
+706,204657266,2,US History,NDHS,2023,Fail,FDC,Black,M,Lee
+707,270039183,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+708,219343712,2,US History,NDHS,2023,Fail,F,Black,F,Lee
+709,206110421,2,US History,NDHS,2023,Fail,F,Black,M,Lee
+710,203923982,2,US History,NDHS,2023,Fail,FDC,Black,M,Lee
+711,203871470,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+712,204148613,2,US History,NDHS,2023,Fail,P,Black,M,Lee
+713,209778539,2,US History,NDHS,2023,Fail,P,Black,F,Lee
+714,219498318,2,US History,NDHS,2023,Fail,F,Black,F,Lee
+715,205214851,1,US History,NDHS,2023,Fail,F,Black,M,Lee
+716,205593676,3,US History,NDHS,2023,Pass,FDC,Hispanic,F,Lee
+717,274858554,3,US History,NDHS,2023,Pass,F,Black,F,Lee
+718,204258966,3,US History,NDHS,2023,Pass,FDC,Hispanic,F,Lee
+719,275049849,1,US History,NDHS,2023,Fail,P,Hispanic,F,Lee
